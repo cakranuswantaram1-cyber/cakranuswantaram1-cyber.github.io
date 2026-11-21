@@ -93,6 +93,14 @@
         "namespace": "android_app",
         "package_name": "io.github.cakranuswantaram1_cyber.editfoto",
         "sha256_cert_fingerprints": ["7F:6A:02:96:2D:A5:95:9E:A3:D5:09:4B:16:53:95:57:C4:8B:9D:C0:6C:E0:48:EF:0A:3F:98:38:5D:52:A5:B1"]
+    }
+   },
+   { 
+       "relation": ["delegate_permission/common.handle_all_urls"],
+       "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.cakranuswantaram1_cyber.ujianonline",
+        "sha256_cert_fingerprints": ["E0:B4:36:1E:C6:4A:4E:2A:07:E9:57:84:FE:90:47:2D:7A:6C:95:FE:AD:F1:73:83:54:3C:83:EC:79:C0:AF:7F"]
       }
    }
  ]
